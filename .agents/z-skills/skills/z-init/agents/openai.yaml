@@ -1,0 +1,4 @@
+interface:
+  display_name: "OPC 项目初始化"
+  short_description: "体检存量项目并重整规范、历史文档、项目画像与技能入口"
+  default_prompt: "使用 $z-init 体检并重整当前 OPC 项目的规范入口。"

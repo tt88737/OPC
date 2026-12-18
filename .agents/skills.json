@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "path": ".agents/z-skills/skills",
+      "include_only": [
+        "z-init",
+        "z-spec",
+        "z-execute",
+        "z-debug",
+        "z-explore",
+        "z-deploy"
+      ]
+    }
+  ]
+}

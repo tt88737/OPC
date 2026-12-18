@@ -38,6 +38,8 @@ $arguments = @(
     '--glob', '!**/.idea/**',
     '--glob', '!**/.vscode/**',
     '--glob', '!.local-backups/**',
+    '--glob', '!.runtime/**',
+    '--glob', '!.m2/**',
     '--glob', '!dependency-tree*.txt',
     '--glob', '!task_plan.md',
     '--glob', '!findings.md',

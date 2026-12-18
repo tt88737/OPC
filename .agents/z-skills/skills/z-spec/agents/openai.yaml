@@ -1,0 +1,4 @@
+interface:
+  display_name: "OPC 需求规格"
+  short_description: "把新需求整理为规则明确、机制克制、可执行可验收的方案"
+  default_prompt: "使用 $z-spec 为这个 OPC 需求制定可执行规格。"

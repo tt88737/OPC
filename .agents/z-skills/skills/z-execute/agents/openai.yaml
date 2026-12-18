@@ -1,0 +1,4 @@
+interface:
+  display_name: "OPC 方案实施"
+  short_description: "按照已确认规格实施 OPC 代码、测试、集成验证与收口审查"
+  default_prompt: "使用 $z-execute 按已确认方案完成实现和验证。"

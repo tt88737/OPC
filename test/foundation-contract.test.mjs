@@ -15,8 +15,8 @@ const { parse: parseYaml } = requireFromFrontend('yaml')
 
 const PINNED_ACTIONS = {
   'actions/checkout': { sha: '3d3c42e5aac5ba805825da76410c181273ba90b1', version: 'v7.0.1' },
-  'actions/setup-java': { sha: '77dd5b2ce225ea11469928ac317850245a74ae78', version: 'v6.2.0' },
-  'actions/setup-node': { sha: '949feb2413d6458794dcd2491c4babbbce0c15c1', version: 'v7.1.0' },
+  'actions/setup-java': { sha: 'd1374f8ac74474200d16ef8ecee22c7ae7a51880', version: 'v6.3.0' },
+  'actions/setup-node': { sha: '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce', version: 'v7.2.0' },
   'actions/upload-artifact': { sha: 'cf430e030ddbb5b0abf93d22962f4752f3646cd9', version: 'v7.0.2' }
 }
 
@@ -281,6 +281,7 @@ test('governance documents record the enforced main branch policy', async () => 
   assert.match(taskPlan, /Task 5\s*\|\s*已完成/)
   assert.match(progress, /2026-11-14/)
   assert.match(policyDocuments, /verify/)
+  assert.match(contributing, /单人维护模式[^\n]*必需批准数为 0[^\n]*自行合并 PR/)
   assert.match(policyDocuments, /(?:至少|需要|要求)[^\n]*1[^\n]*(?:批准|审查)|1[^\n]*(?:批准|审查)/)
   assert.match(policyDocuments, /日常[^\n]*(?:至少|需要|要求)[^\n]*1[^\n]*(?:批准|审查)/)
   assert.match(policyDocuments, /管理员[^\n]*(?:事故|安全修复)[^\n]*(?:无可用|无法获得)[^\n]*(?:审查者|审批)/)

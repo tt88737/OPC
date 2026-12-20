@@ -1,0 +1,4 @@
+interface:
+  display_name: "OPC 发布交付"
+  short_description: "在明确授权后完成提交、推送、发布监控、运行核验与回滚"
+  default_prompt: "使用 $z-deploy 按 OPC 发布手册完成本次交付。"

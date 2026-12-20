@@ -54,8 +54,8 @@
   },
   "overrides": {
     "quill": "2.0.2",
-    "glob": "14.0.4",
-    "minimatch": "11.0.5"
+    "glob": "14.0.9",
+    "minimatch": "11.0.19"
   },
   "resolutions": {
     "quill": "2.0.2"

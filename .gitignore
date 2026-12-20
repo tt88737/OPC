@@ -8,6 +8,10 @@
 target/
 !.mvn/wrapper/maven-wrapper.jar
 
+# Local verification and runtime workspaces
+.runtime/
+.m2/
+
 ######################################################################
 # IDE
 
